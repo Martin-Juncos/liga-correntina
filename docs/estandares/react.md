@@ -43,6 +43,10 @@ src/
 - `import type` para tipos.
 - Listas con `key` estable (`id`, nunca el índice).
 
+## Accesibilidad
+
+- Los estados de un partido se indican con texto visible. El color puede reforzar esa información.
+
 ## Tests
 
 - Vitest + Testing Library. Se busca por rol/label (`getByRole`), no por clase CSS.
