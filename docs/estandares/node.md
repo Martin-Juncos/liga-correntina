@@ -46,4 +46,5 @@ e2e/            servidor levantado de verdad
 ## Tests
 
 - Vitest + supertest contra `app`, sin abrir puerto.
+- En las pruebas de errores de la API, verificar el código HTTP y el formato `{ "error": "mensaje en español" }` de la respuesta.
 - Comandos: `npm test`, `npm run e2e`.
