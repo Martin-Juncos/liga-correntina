@@ -24,3 +24,15 @@ Los datos se guardan en memoria.
 El pedido está incompleto a propósito: descubrí qué falta decidir.
 
 Probar a mano: `npm run dev` (puerto 3000)
+
+## Probar la API
+
+Desde `node/`, ejecutá `npm run dev`. En otra terminal, cargá un resultado y consultá el equipo:
+
+```bash
+curl -i http://localhost:3000/partidos -H 'Content-Type: application/json' -d '{"fecha":10,"local":"camba-cua","visitante":"river","golesLocal":3,"golesVisitante":0}'
+curl -i http://localhost:3000/equipos/camba-cua/partidos
+```
+
+La carga devuelve `201` con el partido y su ID. La consulta devuelve `200` e incluye ese partido.
+Ejecutá `npm test` y `npm run e2e` para comprobar la API.
