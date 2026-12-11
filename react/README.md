@@ -10,3 +10,10 @@
 El pedido está incompleto a propósito: descubrí qué falta decidir.
 
 Probar a mano: `npm run dev`
+
+## Probar las tarjetas
+
+Desde `react/`, ejecutá `npm run dev` y abrí la URL que aparece en la terminal.
+En **Partidos** se muestran la fecha, los equipos y el marcador, con el ganador o el texto «Empate».
+Los partidos sin goles cargados muestran «Pendiente».
+Ejecutá `npm test` para las pruebas de componentes y `npm run e2e` para la prueba en el navegador.
